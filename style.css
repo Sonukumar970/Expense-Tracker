@@ -1,0 +1,307 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap'); */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #334155
+  );
+
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+/* ======================
+   CONTAINER
+====================== */
+
+.container{
+  width:100%;
+  max-width:550px;
+  background:rgba(30,41,59,0.95);
+  backdrop-filter:blur(10px);
+  padding:30px;
+  border-radius:25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+/* ======================
+   MAIN HEADING
+====================== */
+
+h1{
+  text-align:center;
+  color:white;
+  font-size:38px;
+  margin-bottom:25px;
+  font-weight:700;
+}
+
+/* ======================
+   BALANCE SECTION
+====================== */
+
+.balance-box{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.balance-box h2{
+  color:#cbd5e1;
+  font-size:22px;
+  margin-bottom:10px;
+}
+
+#balance{
+  color:white;
+  font-size:42px;
+  font-weight:700;
+}
+
+/* ======================
+   SUMMARY CARDS
+====================== */
+
+.summary{
+  display:flex;
+  gap:15px;
+  margin-bottom:35px;
+}
+
+.card{
+  flex:1;
+  padding:12px 12px;
+  border-radius:10px;
+  text-align:center;
+  color:white;
+  transition:0.3s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card h3{
+  font-size:24px;
+  margin-bottom:10px;
+}
+
+.card p{
+  font-size:24px;
+  font-weight:bold;
+}
+
+/* Income */
+
+.income-card{
+  background:linear-gradient(
+    135deg,
+    #409fe3,
+    #16a34a
+  );
+}
+
+/* Expense */
+
+.expense-card{
+  background:linear-gradient(
+    135deg,
+    #44cdef,
+    #dc2626
+  );
+}
+
+/* ======================
+   FORM SECTION
+====================== */
+
+form{
+  margin-bottom:30px;
+}
+
+.form-section{
+  margin-bottom:28px;
+}
+
+.form-section h2{
+  text-align:center;
+  color:white;
+  margin-bottom:18px;
+  font-size:30px;
+}
+
+/* ======================
+   INPUT FIELDS
+====================== */
+
+input{
+  width:100%;
+  padding:15px;
+  margin-bottom:15px;
+  border:none;
+  border-radius:12px;
+  background:#334155;
+  color:white;
+  font-size:16px;
+  outline:none;
+  transition:0.3s;
+}
+
+input::placeholder{
+  color:#cbd5e1;
+}
+
+input:focus{
+  background:#475569;
+
+  box-shadow:
+    0 0 10px rgba(59,130,246,0.5);
+}
+
+/* ======================
+   BUTTON
+====================== */
+
+button{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(135deg, #3b82f6,#2563eb);
+  color:white;
+  font-size:18px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s ease;
+}
+
+button:hover{
+  transform:translateY(-2px);
+  box-shadow:
+    0 8px 20px rgba(59,130,246,0.4);
+}
+
+/* ======================
+   HISTORY TITLE
+====================== */
+
+.history-title{
+  text-align:center;
+  color:white;
+  font-size:32px;
+  margin-bottom:20px;
+  font-weight:700;
+}
+
+/* ======================
+   TRANSACTION LIST
+====================== */
+
+#transactions{
+  list-style:none;
+}
+
+#transactions li{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#334155;
+  color:white;
+  padding:15px;
+  margin-bottom:15px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+#transactions li:hover{
+  transform:scale(1.02);
+}
+
+/* Income Border */
+
+.income{
+  border-right:6px solid #22c55e;
+}
+
+/* Expense Border */
+
+.expense{
+  border-right:6px solid #ef4444;
+}
+
+/* ======================
+   DELETE BUTTON
+====================== */
+
+#transactions button{
+  width:auto;
+  padding:8px 12px;
+  border:none;
+  border-radius:8px;
+  background:#ef4444;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+#transactions button:hover{
+  background:#dc2626;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+
+@media(max-width:600px){
+
+  .container{
+    padding:20px;
+  }
+
+  h1{
+    font-size:30px;
+  }
+
+  #balance{
+    font-size:35px;
+  }
+
+  .summary{
+    flex-direction:column;
+  }
+
+  .card h3,
+  .card p{
+    font-size:22px;
+  }
+
+  .form-section h2{
+    font-size:26px;
+  }
+
+  .history-title{
+    font-size:28px;
+  }
+
+  #transactions li{
+    flex-direction:column;
+
+    gap:10px;
+
+    text-align:center;
+  }
+
+}

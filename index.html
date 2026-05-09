@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Heading -->
+
+    <h1>Expense Tracker</h1>
+
+    <!-- Balance -->
+
+    <div class="balance-box">
+      <h2>Total Balance</h2>
+      <h1 id="balance">₹0.00</h1>
+
+    </div>
+
+    <!-- Income Expense Summary -->
+
+    <div class="summary">
+    <div class="card income-card">
+    <h3>Income</h3>
+    <p id="income">₹0.00</p>
+
+      </div>
+
+      <div class="card expense-card">
+      <h3>Expense</h3>
+      <p id="expense">₹0.00</p>
+
+      </div>
+
+    </div>
+
+    <!-- Form -->
+    <form id="form">
+
+      <!-- Income -->
+
+      <div class="form-section">
+      <h2>Add Income</h2>
+      <input type="text" id="income-text" placeholder="Income Source">
+      <input type="number" id="income-amount" placeholder="Income Amount">
+      </div>
+
+      <!-- Expense -->
+
+      <div class="form-section">
+      <h2>Add Expense</h2>
+      <input type="text" id="expense-text" placeholder="Expense Name">
+      <input type="number" id="expense-amount" placeholder="Expense Amount">
+      </div>
+
+      <!-- Button -->
+      <button type="submit"> Add Transaction </button>
+
+    </form>
+
+    <!-- History -->
+    <h2 class="history-title">  History </h2>
+
+    <!-- Transaction List -->
+    <ul id="transactions"></ul>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
